@@ -11,10 +11,10 @@ Before writing anything, interview me:
 - Ask the question you think I'm most likely to have overlooked.
 
 Once the interview is done, write a PRD with these sections:
-1. **Problem** — who, what, why now
-2. **Solution** — the proposed approach
-3. **User Stories** — each with acceptance criteria
-4. **Success Metrics** — how we'll know it worked
-5. **Open Questions** — what's still unresolved
+1. **Problem**: who, what, why now
+2. **Solution**: the proposed approach
+3. **User Stories**: each with acceptance criteria
+4. **Success Metrics**: how we'll know it worked
+5. **Open Questions**: what's still unresolved
 
 Keep it crisp. Decision-relevant detail only.

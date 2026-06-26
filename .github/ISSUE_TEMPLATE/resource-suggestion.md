@@ -14,7 +14,7 @@ assignees: []
 
 ## Why it belongs here
 
-[1–2 sentences on what it teaches and who it helps]
+[1-2 sentences on what it teaches and who it helps]
 
 ## Which role(s) is it most useful for?
 

@@ -1,11 +1,11 @@
-# CLAUDE.md — QA Engineer
+# CLAUDE.md: QA Engineer
 
-> Drop this in your project (or test) root as `CLAUDE.md`. Keep it lean. Pair it with 8–12 targeted QA skills, not 40 broad ones.
+> Drop this in your project (or test) root as `CLAUDE.md`. Keep it lean. Pair it with 8-12 targeted QA skills, not 40 broad ones.
 
 ## Project Under Test
-- **App:** [name — one line]
+- **App:** [name, one line]
 - **Stack under test:** [e.g. Node API + React frontend]
-- **Test frameworks:** [e.g. Vitest (unit), Playwright (E2E)] — pick ONE E2E framework, not both
+- **Test frameworks:** [e.g. Vitest (unit), Playwright (E2E)], pick ONE E2E framework, not both
 
 ## Test Commands
 ```bash
@@ -15,9 +15,9 @@
 ```
 
 ## Test Architecture (Non-Negotiable)
-- Page Object Model for all E2E tests — no raw selectors in test files
+- Page Object Model for all E2E tests, no raw selectors in test files
 - Always `await` async interactions
-- No hardcoded credentials — use env config / fixtures
+- No hardcoded credentials, use env config / fixtures
 - Every test has explicit assertions
 
 ## Prioritization

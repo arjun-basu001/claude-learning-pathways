@@ -1,5 +1,5 @@
 ---
-description: Prepare a complete pull request — summary, tests, and checklist
+description: Prepare a complete pull request: summary, tests, and checklist
 ---
 
 You are preparing a pull request for the current branch.

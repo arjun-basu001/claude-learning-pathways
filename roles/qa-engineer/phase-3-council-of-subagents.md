@@ -1,14 +1,14 @@
-# 🎼 Phase 3 — The Council of Sub-Agents (Week 5+)
+# 🎼 Phase 3: The Council of Sub-Agents (Week 5+)
 
-[🧪 Back to QA Engineer path](README.md) · [← Phase 2](phase-2-workflows-as-commands.md)
+[🧪 Back to the QA Engineer path](README.md) · [← Phase 2](phase-2-workflows-as-commands.md)
 
-> **Goal:** Stop thinking about individual tests. Start thinking about testing as a **pipeline** of specialized agents passing work between them.
+> **Goal:** Stop thinking about individual tests and start thinking about testing as a pipeline of specialized agents handing work to each other.
 
 ---
 
 ## The Four-Agent Pipeline
 
-Each agent lives as a Markdown file in `.claude/agents/`. Templates are at [04-subagents/ in claude-howto](https://github.com/luongnv89/claude-howto/tree/main/04-subagents) — copy them, then adapt.
+Each agent lives as a Markdown file in `.claude/agents/`. The templates are in [04-subagents/ in claude-howto](https://github.com/luongnv89/claude-howto/tree/main/04-subagents). Copy them, then adapt.
 
 ```mermaid
 flowchart LR
@@ -26,42 +26,42 @@ flowchart LR
 ```
 
 ### 🔍 The Analyst
-Reads source code, extracts selectors, maps user workflows, surfaces edge cases. Outputs a **Feature Design Document** that the next agent picks up.
+Reads the source code, extracts selectors, maps user workflows, and surfaces edge cases. It outputs a Feature Design Document that the next agent picks up.
 
 ### 📐 The Architect
-Turns that document into a prioritized test plan — **P0** for critical paths, **P1** for core functionality, **P2** for edge cases.
+Turns that document into a prioritized test plan: P0 for critical paths, P1 for core functionality, P2 for edge cases.
 
 ### 🛠️ The Engineer
-Writes test code using **only selectors the Analyst verified**, following your Page Object Model. No raw selectors in test files.
+Writes the test code using only selectors the Analyst verified, following your Page Object Model. No raw selectors in test files.
 
 ### 🛡️ The Sentinel
-The one people skip building. Audits *everything* before you see it:
+This is the one people skip building. It audits everything before you see it:
 - Raw selectors in tests
 - Missing `await` keywords
 - Hardcoded credentials
 - Missing assertions
 - Anti-patterns
 
-Outputs **APPROVE** or **BLOCK** with specifics.
+Then it outputs APPROVE or BLOCK with specifics.
 
-> ⚠️ Skip the Sentinel and the other three agents produce coverage with **debt quietly baked in.**
+> ⚠️ Skip the Sentinel and the other three agents will produce coverage with debt quietly baked in.
 
 ---
 
 ## ⚠️ Things That Will Bite You
 
-- 📦 **Installing every QA skill at once** — 8–12 matched to your stack beats 40 broad ones.
-- 📸 **Playwright MCP in marathon sessions** — it screenshots everything; scope it to exploratory sessions.
-- ✅ **Treating generated tests as done** — selectors go stale; review before CI.
-- 🔀 **Both Playwright and Cypress in one repo** — Claude picks alphabetically.
+- 📦 **Installing every QA skill at once.** The 8 to 12 matched to your stack beat 40 broad ones.
+- 📸 **Playwright MCP through marathon sessions.** It screenshots everything, so keep it scoped to exploratory sessions.
+- ✅ **Treating generated tests as finished.** Selectors go stale, so review before CI.
+- 🔀 **Both Playwright and Cypress in one repo.** Claude picks alphabetically.
 
 ---
 
 ## 📚 Phase 3 Resources
 
-- 📖 [How AI Agents Automated Our QA: 700+ Tests — OpenObserve](https://openobserve.ai/blog/autonomous-qa-testing-ai-agents-claude-code/)
-- 📖 [Introduction to Subagents — Anthropic Academy (free)](https://anthropic.skilljar.com/introduction-to-subagents)
+- 📖 [How AI Agents Automated Our QA, 700+ Tests (OpenObserve)](https://openobserve.ai/blog/autonomous-qa-testing-ai-agents-claude-code/)
+- 📖 [Introduction to Subagents (Anthropic Academy, free)](https://anthropic.skilljar.com/introduction-to-subagents)
 
 ---
 
-🎉 **You've completed the QA Engineer path.** Your test pipeline now scales with your team — and the Sentinel keeps quality debt out of CI.
+🎉 That's the QA Engineer path. Your test pipeline now scales with your team, and the Sentinel keeps quality debt out of CI.

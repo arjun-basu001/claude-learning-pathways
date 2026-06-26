@@ -1,4 +1,4 @@
-# 🎼 Phase 3 — Org-wide Agentic Engineering (Week 7+)
+# 🎼 Phase 3: Org-wide Agentic Engineering (Week 7+)
 
 [🏗️ Back to Engineering Leader path](README.md) · [← Phase 2](phase-2-build-governance.md)
 
@@ -8,7 +8,7 @@
 
 ## 1. The Multi-Agent Decision: When to Fan Out
 
-Multi-agent orchestration is **not a default upgrade.** Subagents are for task distribution when work is genuinely parallel — and they burn roughly **15× the tokens** of a single session.
+Multi-agent orchestration is **not a default upgrade.** Subagents are for task distribution when work is genuinely parallel, and they burn roughly **15× the tokens** of a single session.
 
 ```mermaid
 flowchart TD
@@ -24,7 +24,7 @@ flowchart TD
 
 **Fan out when:** tasks are genuinely parallel (different services, files, no interdependencies); each subtask justifies the cost; blast radius is isolated via git worktrees and scoped permissions.
 
-**Don't fan out** when work is sequentially coupled — one agent reasoning through the chain is cheaper, more reliable, and produces fewer merge conflicts.
+**Don't fan out** when work is sequentially coupled, one agent reasoning through the chain is cheaper, more reliable, and produces fewer merge conflicts.
 
 ---
 
@@ -34,9 +34,9 @@ This is the section that keeps most engineering-leader guides from being actuall
 
 | Risk | Mitigation |
 |------|------------|
-| 🔗 **MCP supply chain** — 655 malicious skills + 28 CVEs documented (mid-2026) | Vet every MCP server; use the community-vetted MCP Safe List. Don't trust the first GitHub result. |
-| 💉 **Prompt injection** — malicious file content redirects instructions | Add `PreToolUse` hooks that scan for injection patterns |
-| 🔑 **Secrets exposure** — broad repo access can surface secrets in outputs | Secrets-scanning `PostToolUse` hooks are table stakes, not optional |
+| 🔗 **MCP supply chain**: 655 malicious skills + 28 CVEs documented (mid-2026) | Vet every MCP server; use the community-vetted MCP Safe List. Don't trust the first GitHub result. |
+| 💉 **Prompt injection**: malicious file content redirects instructions | Add `PreToolUse` hooks that scan for injection patterns |
+| 🔑 **Secrets exposure**: broad repo access can surface secrets in outputs | Secrets-scanning `PostToolUse` hooks are table stakes, not optional |
 | 📈 **Permission creep** | Set `--permission-mode plan` as team default. Claude proposes, engineers approve. |
 
 📋 Security module: [SECURITY.md in claude-howto](https://github.com/luongnv89/claude-howto/blob/main/SECURITY.md)
@@ -51,7 +51,7 @@ Vagueness creates anxiety. Be explicit:
 |------|--------|-------|
 | **Senior Engineers** | Write code, review PRs, mentor | Design agentic workflows, govern AI outputs, mentor on orchestration patterns |
 | **Engineering Managers** | Task management, code review | Design workflow patterns, own DORA measurement, run governance |
-| **Junior Engineers** | Implement tickets | Review and verify AI-generated code — genuinely different learning path |
+| **Junior Engineers** | Implement tickets | Review and verify AI-generated code: genuinely different learning path |
 | **CTOs / VPs Eng** | Platform decisions, roadmap, hiring | Org redesign, AI governance, ROI accountability |
 
 ---
@@ -67,11 +67,11 @@ Vagueness creates anxiety. Be explicit:
 
 ## 📚 Phase 3 Resources
 
-- 📖 [Multi-Agent Orchestration for Engineering Teams — techarion.com](https://techarion.com/blog/claude-code-multi-agent-orchestration-engineering-teams)
-- 📖 [Agent Teams — official docs](https://code.claude.com/docs/en/agent-teams)
-- 📖 [Claude Code Best Practices — official docs](https://code.claude.com/docs/en/best-practices)
-- 📖 [Claude Code Best Practices Wiki — MuhammadUsmanGM (GitHub)](https://github.com/MuhammadUsmanGM/claude-code-best-practices)
+- 📖 [Multi-Agent Orchestration for Engineering Teams: techarion.com](https://techarion.com/blog/claude-code-multi-agent-orchestration-engineering-teams)
+- 📖 [Agent Teams: official docs](https://code.claude.com/docs/en/agent-teams)
+- 📖 [Claude Code Best Practices: official docs](https://code.claude.com/docs/en/best-practices)
+- 📖 [Claude Code Best Practices Wiki: MuhammadUsmanGM (GitHub)](https://github.com/MuhammadUsmanGM/claude-code-best-practices)
 
 ---
 
-🎉 **You've completed the Engineering Leader path.** Your org now runs agentic engineering deliberately — with governance, measurement, and a security model that holds up.
+🎉 **You've completed the Engineering Leader path.** Your org now runs agentic engineering deliberately, with governance, measurement, and a security model that holds up.

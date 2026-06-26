@@ -1,9 +1,9 @@
-# CLAUDE.md — Software Developer
+# CLAUDE.md: Software Developer
 
 > Drop this in your project root as `CLAUDE.md`. Trim to **under 60 lines**. Put personal cross-project prefs in `~/.claude/CLAUDE.md` and directory-specific rules in `./src/<area>/CLAUDE.md`.
 
 ## Project
-- **Name:** [project name — one line]
+- **Name:** [project name, one line]
 - **Stack:** [e.g. TypeScript, Node, React, Postgres]
 - **Package manager:** [npm / pnpm / yarn]
 
@@ -28,9 +28,9 @@
 
 ## Do Not Touch
 - [generated files, migrations, vendored code, etc.]
-- [secrets / .env — never read or echo]
+- [secrets / .env, never read or echo]
 
 ## Notes for Claude
 - Prefer Plan Mode for changes touching more than 3 files.
 - Describe outcomes, not line-by-line edits.
-- Keep this file lean — move detailed rules to `.claude/rules/*.md` with path globs.
+- Keep this file lean, move detailed rules to `.claude/rules/*.md` with path globs.

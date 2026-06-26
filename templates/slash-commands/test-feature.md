@@ -14,8 +14,8 @@ Feature / branch: $ARGUMENTS
 4. Use the project's existing test framework and patterns (Page Object Model for E2E; no raw selectors).
 5. Flag any changed code without test coverage.
 6. Output a risk-ranked test plan:
-   - **P0** — must pass before merge
-   - **P1** — regression coverage
-   - **P2** — deferrable edge cases
+   - **P0**: must pass before merge
+   - **P1**: regression coverage
+   - **P2**: deferrable edge cases
 
 End with a short summary of coverage gaps that still need human judgment.

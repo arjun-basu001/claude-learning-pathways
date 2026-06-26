@@ -1,8 +1,8 @@
-# ⚙️ Phase 2 — Build the Governance Layer (Weeks 3–6)
+# ⚙️ Phase 2: Build the Governance Layer (Weeks 3-6)
 
 [🏗️ Back to Engineering Leader path](README.md) · [← Phase 1](phase-1-use-it-yourself.md) · **Next:** [Phase 3 →](phase-3-org-wide-agentic.md)
 
-> **Goal:** Turn personal understanding into team infrastructure — shared policy, deterministic enforcement, one-command distribution, and measurable baselines.
+> **Goal:** Turn personal understanding into team infrastructure, shared policy, deterministic enforcement, one-command distribution, and measurable baselines.
 
 ---
 
@@ -25,7 +25,7 @@ One file that every engineer starts from:
 
 ## Workflow
 - Tests pass before you mark a task done: npm test
-- Commit after every meaningful Claude change — rollback insurance
+- Commit after every meaningful Claude change, rollback insurance
 - Plan Mode for anything touching more than 3 files
 ```
 
@@ -35,7 +35,7 @@ One file that every engineer starts from:
 
 ## 2. Hooks as Governance Infrastructure
 
-`CLAUDE.md` is advice. **Hooks are enforcement.** Deploy org-wide via **managed settings** — they run before individual engineer settings and **can't be overridden:**
+`CLAUDE.md` is advice. **Hooks are enforcement.** Deploy org-wide via **managed settings**, they run before individual engineer settings and **can't be overridden:**
 
 ```json
 {
@@ -90,9 +90,9 @@ This is how you make the ROI argument with **evidence instead of vibes.**
 
 ## 📚 Phase 2 Resources
 
-- 📖 [Best Practices — official docs](https://code.claude.com/docs/en/best-practices)
-- 📖 [Hooks Reference — official docs](https://code.claude.com/docs/en/hooks)
+- 📖 [Best Practices: official docs](https://code.claude.com/docs/en/best-practices)
+- 📖 [Hooks Reference: official docs](https://code.claude.com/docs/en/hooks)
 
 ---
 
-**Next:** [Phase 3 — Org-wide Agentic Engineering →](phase-3-org-wide-agentic.md)
+**Next:** [Phase 3: Org-wide Agentic Engineering →](phase-3-org-wide-agentic.md)

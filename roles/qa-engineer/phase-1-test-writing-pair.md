@@ -1,20 +1,20 @@
-# 📘 Phase 1 — Claude as Test-Writing Pair (Weeks 1–2)
+# 📘 Phase 1: Claude as Test-Writing Pair (Weeks 1-2)
 
-[🧪 Back to QA Engineer path](README.md) · **Next:** [Phase 2 →](phase-2-workflows-as-commands.md)
+[🧪 Back to the QA Engineer path](README.md) · **Up next:** [Phase 2 →](phase-2-workflows-as-commands.md)
 
-> **Goal:** Get Claude generating production-grade tests against your *real* source code — and learn to use checkpoints as a safety net for exploratory testing.
+> **Goal:** Get Claude generating production-grade tests against your real source code, and learn to use checkpoints as a safety net for exploratory testing.
 
 ---
 
 ## 1. Start Here
 
-[**Claude Code 101 — Anthropic Academy (free)**](https://anthropic.skilljar.com/claude-code-101).
+Begin with [Claude Code 101 on Anthropic Academy](https://anthropic.skilljar.com/claude-code-101). It's free.
 
 ---
 
 ## 2. Install the QA Skills Starter Pack
 
-Without it, Claude generates *vaguely correct* test code. With it, Claude generates production-grade tests using **Page Object Model** structure, proper **async handling**, and **CI integration.**
+Without it, Claude generates test code that's only vaguely correct. With it, you get production-grade tests that use the Page Object Model, handle async properly, and integrate with CI.
 
 ```bash
 npm install -g @qaskills/cli
@@ -22,7 +22,7 @@ npx @qaskills/cli init
 npx @qaskills/cli add playwright-e2e-testing vitest-unit-testing accessibility-axe-pa11y ci-github-actions-test-matrix --agent claude-code
 ```
 
-> 💡 Install **8–12 targeted skills** that match your stack, not 40 broad ones. Skills cost tokens.
+> 💡 Install 8 to 12 targeted skills that match your stack, not 40 broad ones. Skills cost tokens.
 
 ---
 
@@ -37,13 +37,13 @@ Generate:
 Use Jest. Match patterns in __tests__/
 ```
 
-It reads the **actual source code.** The generated tests reflect real implementation logic — not your guess about it.
+It reads the actual source code, so the generated tests reflect the real implementation rather than your guess about it.
 
 ---
 
 ## 4. Checkpoints for Exploratory Testing
 
-Before any exploratory session, you've got a free safety net: Claude saves state at every prompt. `/rewind` rolls back to any prior state.
+Before any exploratory session you have a free safety net, since Claude saves state at every prompt. `/rewind` rolls back to any earlier state.
 
 ```mermaid
 flowchart LR
@@ -54,7 +54,7 @@ flowchart LR
     style E fill:#16a34a,color:#fff
 ```
 
-Experiment without consequence — exactly the right environment for exploratory testing.
+You can experiment without consequences, which is exactly the right setup for exploratory testing.
 
 ---
 
@@ -65,16 +65,16 @@ Experiment without consequence — exactly the right environment for exploratory
 /lesson-quiz memory
 ```
 
-Confirm the fundamentals before building on them.
+Confirm the fundamentals before you build on them.
 
 ---
 
 ## 📚 Phase 1 Resources
 
-- 📖 [Claude Code 101 — Anthropic Academy (free)](https://anthropic.skilljar.com/claude-code-101)
-- 📖 [Claude Code for QA Testing — TestCollab](https://testcollab.com/claude-code-for-qa-testing)
-- 📖 [Automated QA Testing in Claude Code — Foxbox Digital](https://www.foxbox.com/blog/automated-testing-in-claude-code)
+- 📖 [Claude Code 101 (Anthropic Academy, free)](https://anthropic.skilljar.com/claude-code-101)
+- 📖 [Claude Code for QA Testing (TestCollab)](https://testcollab.com/claude-code-for-qa-testing)
+- 📖 [Automated QA Testing in Claude Code (Foxbox Digital)](https://www.foxbox.com/blog/automated-testing-in-claude-code)
 
 ---
 
-**Next:** [Phase 2 — Workflows as Commands →](phase-2-workflows-as-commands.md)
+**Up next:** [Phase 2: Workflows as Commands →](phase-2-workflows-as-commands.md)

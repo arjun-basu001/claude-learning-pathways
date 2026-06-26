@@ -1,8 +1,8 @@
 # 🧱 Templates
 
-Copy-paste, ready-to-edit building blocks referenced throughout the role paths. Templates are **first-class citizens** here — not just descriptions of them.
+Copy-paste, ready-to-edit building blocks referenced throughout the role paths. Templates are **first-class citizens** here, not just descriptions of them.
 
-## 📄 [`claude-md/`](claude-md/) — Memory Files
+## 📄 [`claude-md/`](claude-md/): Memory Files
 
 Role-specific `CLAUDE.md` starters. Drop one in your project root (or `~/.claude/`), then trim and customize. Keep project files **under 60 lines.**
 
@@ -13,7 +13,7 @@ Role-specific `CLAUDE.md` starters. Drop one in your project root (or `~/.claude
 | 📦 Product Manager | [product-manager.md](claude-md/product-manager.md) |
 | 🏗️ Engineering Leader (team policy) | [engineering-leader.md](claude-md/engineering-leader.md) |
 
-## ⌨️ [`slash-commands/`](slash-commands/) — Reusable Workflows
+## ⌨️ [`slash-commands/`](slash-commands/): Reusable Workflows
 
 Markdown files that go in `.claude/commands/`. Invoke with `/<filename>`.
 
@@ -24,9 +24,9 @@ Markdown files that go in `.claude/commands/`. Invoke with `/<filename>`.
 | [`/test-feature`](slash-commands/test-feature.md) | Risk-ranked QA test plan for a feature/branch |
 | [`/prd-interview`](slash-commands/prd-interview.md) | PM interview → structured PRD |
 
-## 🪝 [`hooks/`](hooks/) — Deterministic Enforcement
+## 🪝 [`hooks/`](hooks/): Deterministic Enforcement
 
-Hooks fire **every single time** — unlike advisory `CLAUDE.md` rules. Use them for formatting, secrets scanning, and pre-commit checks.
+Hooks fire **every single time**, unlike advisory `CLAUDE.md` rules. Use them for formatting, secrets scanning, and pre-commit checks.
 
 | File | What it does |
 |------|--------------|

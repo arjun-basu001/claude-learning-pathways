@@ -1,6 +1,6 @@
 # 🤝 Contributing to Claude Learning Pathways
 
-First off — **thank you** for taking the time to contribute! This is a community-maintained learning resource, and it stays useful only because people like you keep it accurate and current.
+First off, **thank you** for taking the time to contribute! This is a community-maintained learning resource, and it stays useful only because people like you keep it accurate and current.
 
 ## 📋 Table of Contents
 
@@ -59,7 +59,7 @@ You don't need to be an expert to help. The most valuable contributions are ofte
 - **Headings:** Use emoji prefixes for top-level sections to aid scannability (e.g. `## 🎯 Overview`).
 - **Tables:** Use them for comparisons, role info, and phase breakdowns.
 - **Code blocks:** Always specify the language for syntax highlighting (` ```bash `, ` ```json `, ` ```markdown `).
-- **Links:** Use descriptive link text — e.g. `[Claude Code 101](https://...)`, never `[click here](https://...)`.
+- **Links:** Use descriptive link text: e.g. `[Claude Code 101](https://...)`, never `[click here](https://...)`.
 - **Tone:** Direct, practical, no hype. Write like you're helping a colleague, not selling a product.
 - **Line length:** Keep paragraphs reasonably short for readability on GitHub.
 
@@ -67,7 +67,7 @@ You don't need to be an expert to help. The most valuable contributions are ofte
 
 ## Reporting Issues
 
-Use our issue templates — they make triage fast:
+Use our issue templates, they make triage fast:
 
 - 🔗 [Report a broken link](.github/ISSUE_TEMPLATE/broken-link.md)
 - ➕ [Suggest a resource](.github/ISSUE_TEMPLATE/resource-suggestion.md)
