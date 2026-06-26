@@ -1,0 +1,30 @@
+{
+  "//": "Example Claude Code hooks. Place under your settings (.claude/settings.json) or managed settings for org-wide, non-overridable enforcement.",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "//": "Auto-format every file Claude edits or writes.",
+        "matcher": "Edit|Write",
+        "hooks": [
+          { "type": "command", "command": "npx prettier --write \"$CLAUDE_FILE_PATH\"" }
+        ]
+      },
+      {
+        "//": "Scan every edited/written file for secrets. Deterministic — fires every time.",
+        "matcher": "Edit|Write",
+        "hooks": [
+          { "type": "command", "command": "bash ~/.claude/hooks/security-scan.sh \"$CLAUDE_FILE_PATH\"" }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "//": "Optional: scan content Claude is about to read for prompt-injection patterns.",
+        "matcher": "Read",
+        "hooks": [
+          { "type": "command", "command": "bash ~/.claude/hooks/security-scan.sh \"$CLAUDE_FILE_PATH\"" }
+        ]
+      }
+    ]
+  }
+}
